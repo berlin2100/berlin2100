@@ -24,33 +24,28 @@ Hello! I'm Ahmad Komail Azizi, an Information Systems student passionate about s
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,php,js,html,css,git,github,vscode,linux" />
 </p>---
+## 🚀 Featured Projects
 
-🚀 Featured Projects
+### ♟️ ChessAI
+An offline chess application powered by Stockfish.
+- Focus: Chess engine integration and user experience.
 
-Project| Description
-♟️ ChessAI| An offline chess application powered by Stockfish
-🏙️ Diwar Kabul| A local marketplace web application
-📊 Habit Tracker| A web application for tracking daily habits
+### 🏙️ Diwar Kabul
+A local marketplace web application.
+- Focus: Web development and practical software solutions.
+
+### 📊 Habit Tracker
+A web application for tracking daily habits.
+- Focus: Productivity and web development.
+
 
 ---
 
-📈 GitHub Statistics
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=berlin2100&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=berlin2100&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>---
+I believe in consistent learning, building projects,
+and improving my development skills every day.
 
-🤝 Connect With Me
+Explore my repositories and follow my progress:
 
-<p align="left">
-  <a href="https://github.com/berlin2100">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>---
-
-<p align="center">
-  <i>"Great things are built one step at a time."</i>
-</p><p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/berlin2100?tab=repositories)
