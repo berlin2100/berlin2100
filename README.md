@@ -24,6 +24,8 @@ Hello! I'm Ahmad Komail Azizi, an Information Systems student passionate about s
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,php,js,html,css,git,github,vscode,linux" />
 </p>---
+---
+
 ## 🚀 Featured Projects
 
 ### ♟️ ChessAI
