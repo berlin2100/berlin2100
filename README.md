@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-banner.png" alt="Ahmad Komail Azizi - Developer Banner" width="100%" />
+</p>
+
 <h1 align="center">Hi, I'm Ahmad Komail Azizi 👋</h1>
 
 <h3 align="center">
