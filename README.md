@@ -1,16 +1,56 @@
-## Hi there 👋
+Ahmad Komail Azizi
 
-<!--
-**berlin2100/berlin2100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems Student | Software Developer | Python & AI Enthusiast
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Software;Exploring+Python+%26+Artificial+Intelligence;Learning+Every+Day+%F0%9F%9A%80" />
+</p>---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👨‍💻 About Me
+
+Hello! I'm Ahmad Komail Azizi, an Information Systems student passionate about software development and technology.
+
+- 🎓 Studying Information Systems
+- 💻 Interested in Software Development
+- 🐍 Exploring Python and Artificial Intelligence
+- 🤖 Interested in Android Development
+- 🚀 Building practical projects and learning new technologies
+- 🌱 Always learning, improving, and creating.
+
+---
+
+🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,php,js,html,css,git,github,vscode,linux" />
+</p>---
+
+🚀 Featured Projects
+
+Project| Description
+♟️ ChessAI| An offline chess application powered by Stockfish
+🏙️ Diwar Kabul| A local marketplace web application
+📊 Habit Tracker| A web application for tracking daily habits
+
+---
+
+📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=berlin2100&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=berlin2100&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>---
+
+🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/berlin2100">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>---
+
+<p align="center">
+  <i>"Great things are built one step at a time."</i>
+</p><p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
